@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رتّب أفكاري – Arrange My Thoughts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <button class="brand" data-go="home" aria-label="الصفحة الرئيسية">
+    <span id="logoFak"></span><b>رتّب أفكاري</b>
+  </button>
+  <nav id="nav" aria-label="التنقل">
+    <button data-go="units">📚 الوحدات</button>
+    <button data-go="games">🎮 الألعاب</button>
+    <button data-go="smart">🧭 مساري</button>
+    <button data-go="results">⭐ نتائجي</button>
+    <button data-go="teacher">👩‍🏫 المعلم</button>
+  </nav>
+  <div id="who"></div>
+</header>
+
+<main>
+  <!-- 1. الصفحة الرئيسية -->
+  <section class="page" id="p-home">
+    <div class="hero">
+      <div>
+        <h1 id="homeTitle">مرحبًا يا صديقي!</h1>
+        <p class="lead">أنا فكّور. سنتعلّم معًا كيف نرتّب الصور والكلمات والخطوات، خطوةً بعد خطوة.</p>
+        <div id="homeCta" class="row"></div>
+        <div class="row"><button class="btn ghost" data-go="smart">🧭 التدريب الذكي</button><button class="btn ghost" data-go="games">🎮 العب الآن</button></div>
+      </div>
+      <div class="heroFak" id="heroFak"></div>
+    </div>
+    <h2 class="mt">طريقك في التعلّم</h2>
+    <div class="steps" id="steps"></div>
+  </section>
+
+  <!-- 2. تسجيل الدخول -->
+  <section class="page" id="p-login">
+    <div class="panel">
+      <h2>من أنت؟</h2>
+      <p class="sub">اختر اسمًا مستعارًا وصورة. لا نحتاج اسمك الحقيقي.</p>
+      <form id="loginForm" autocomplete="off">
+        <label for="nick" class="lab">اسمي المستعار</label>
+        <input id="nick" maxlength="14" placeholder="مثال: نجم الصباح" required>
+        <p class="lab">صورتي</p>
+        <div class="avs" id="avs"></div>
+        <button class="btn big" type="submit">ادخل ←</button>
+      </form>
+      <div id="oldUsers"></div>
+    </div>
+  </section>
+
+  <!-- 3 و 8. الاختبار القبلي والبعدي -->
+  <section class="page" id="p-test"><div id="testBox" class="stage"></div></section>
+
+  <!-- 4. الوحدات -->
+  <section class="page" id="p-units"><div id="unitsBox"></div></section>
+
+  <!-- 5. الألعاب -->
+  <section class="page" id="p-games"><div id="gamesBox"></div></section>
+
+  <!-- شاشة اللعب (للوحدات والألعاب) -->
+  <!-- المسار الذكي (التكيّف التعليمي) -->
+  <section class="page" id="p-smart"><div id="smartBox"></div></section>
+
+  <section class="page" id="p-play"><div id="playBox" class="stage"></div></section>
+
+  <!-- 6. النتائج -->
+  <section class="page" id="p-results"><div id="resBox"></div></section>
+
+  <!-- 7. لوحة المعلم -->
+  <section class="page" id="p-teacher"><div id="teachBox"></div></section>
+</main>
+
+<aside id="mascot" aria-live="polite">
+  <div id="bubble"></div>
+  <div id="fakBox"></div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
